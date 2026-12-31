@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 75375,
-    "version": "1.21.1"
+    "ip": "VeryStableSMP-bela.aternos.me",
+    "port": 40765,
+    "version": "26.4.1"
   },
   "position": {
     "enabled": true,
