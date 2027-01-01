@@ -8,7 +8,7 @@
   "server": {
     "ip": "VeryStableSMP-bela.aternos.me",
     "port": 40765,
-    "version": "26.4.1"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
